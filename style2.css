@@ -1,0 +1,96 @@
+.srv-bg22{
+   width: 25%;
+   background-image: url(images/we1.jpg);
+   background-position: center;
+   background-size: cover;
+   background-repeat: no-repeat;
+   height: 50vh;
+   transition: all 0.5s ease-in-out;
+}
+
+.srv-bg44{
+   width: 25%;
+   background-image: url(images/streetwear-model-with-mask-2022-08-01-02-01-42-utc.jpg);
+   background-position: center;
+   background-size: cover;
+   background-repeat: no-repeat;
+   height: 50vh;
+   transition: all 0.5s ease-in-out;
+}
+.srv-bg22 h5{
+   text-align: center;
+   color: #ffffff;
+   font-size: 20px;
+   font-weight: 600;
+}
+.srv-bg44 h5{
+   text-align: center;
+   color: #ffffff;
+   font-size: 20px;
+   font-weight: 600;
+}
+
+.services-sec h4{
+    font-weight: 600;
+}
+.services-sec h3{
+    font-weight: 600;
+}
+.srv-abt{
+   background-color: #07090a;
+}
+.lft p{
+   color: #A98A5B !important;
+   font-weight: 500;
+
+}
+.lft h4{
+   font-weight: 600;
+   font-size: 30px;
+}
+.sv-icon{
+   width: 80px;
+   height: 80px;
+   background-color: #000000;
+}
+
+.fa-camera{
+   font-size: 30px;
+   color: #ffffff;
+}
+.fa-shirt{
+font-size: 30px;
+   color: #ffffff;
+}
+.fa-bell{
+   font-size: 30px;
+   color: #ffffff;
+}
+.fa-image{
+   font-size: 30px;
+   color: #ffffff;
+}
+.c-txt h4{
+   color: #A98A5B;
+   font-weight: 600;
+}
+.srv-hov:hover .sv-icon{
+   width: 80px;
+   height: 80px;
+  background-color: #ffffff;
+}
+.srv-hov:hover .fa-camera{
+   color: #000;
+}
+.srv-hov:hover .fa-image{
+   color: #000;
+}
+.srv-hov:hover .fa-bell{
+   color: #000;
+}
+.srv-hov:hover .fa-shirt{
+   color: #000;
+}
+.srv-hov:hover .c-txt h4{
+   color: #ffffff;
+}
